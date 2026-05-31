@@ -10,7 +10,7 @@ A **4-key rhythm game** on the STM32L432KCU6 (Nucleo-L432KC) — hit falling not
 |-----------|--------|
 | MCU | STM32L432KCU6 (Nucleo-L432KC) |
 | Display | 0.96" OLED (I2C) |
-| Input | 5× capacitive touch keys |
+| Input | 4× capacitive touch keys + 1× mechanical key|
 | Audio | DAC + DMA + LM386 + Speaker |
 
 ## Features
